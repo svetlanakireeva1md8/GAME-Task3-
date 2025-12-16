@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Платформер</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>JavaScript Платформер</h1>
+        <p class="subtitle">Собери все монеты и достигни финиша!</p>
+        
+        <div class="game-container">
+            <div class="level-indicator">Уровень: <span id="level">1</span></div>
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+            
+            <div id="gameOverScreen" class="game-over hidden">
+                <h2>Игра окончена!</h2>
+                <p>Вы набрали: <span id="finalScore">0</span> очков</p>
+                <button id="restartButton">Играть снова</button>
+            </div>
+            
+            <div id="levelCompleteScreen" class="level-complete hidden">
+                <h2>Уровень пройден!</h2>
+                <p>Вы набрали: <span id="levelScore">0</span> очков</p>
+                <p>Бонус за время: +<span id="timeBonus">0</span></p>
+                <p>Бонус за монеты: +<span id="coinBonus">0</span></p>
+                <p>Общий бонус: +<span id="totalBonus">0</span></p>
+                <p>Следующий уровень: <span id="nextLevelNumber">2</span></p>
+                <button id="nextLevelButton">Следующий уровень</button>
+            </div>
+            
+            <div id="gameCompleteScreen" class="game-complete hidden">
+                <h2>Поздравляем!</h2>
+                <p>Вы прошли все уровни!</p>
+                <p>Финальный счет: <span id="finalTotalScore">0</span> очков</p>
+                <button id="playAgainButton">Играть снова</button>
+            </div>
+        </div>
+        
+        <div class="ui-panel">
+            <div class="stats">
+                <div class="stat">
+                    <div>Очки</div>
+                    <div class="stat-value" id="score">0</div>
+                </div>
+                <div class="stat">
+                    <div>Монеты</div>
+                    <div class="stat-value" id="coins">0/5</div>
+                </div>
+                <div class="stat">
+                    <div>Жизни</div>
+                    <div class="stat-value" id="lives">3</div>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <button id="startButton">Старт</button>
+                <button id="pauseButton">Пауза</button>
+                <button id="resetButton">Сброс</button>
+            </div>
+        </div>
+        
+        <div class="mobile-controls">
+            <div class="mobile-btn" id="leftBtn">←</div>
+            <div class="mobile-btn" id="jumpBtn">↑</div>
+            <div class="mobile-btn" id="rightBtn">→</div>
+        </div>
+        
+        <div class="instructions">
+            <h2>Управление</h2>
+            <p>Используйте клавиши <span class="key">A</span> / <span class="key">←</span> для движения влево, 
+               <span class="key">D</span> / <span class="key">→</span> для движения вправо, 
+               <span class="key">Space</span> / <span class="key">W</span> / <span class="key">↑</span> для прыжка</p>
+            <p>Соберите все монеты и достигните финишного флага, чтобы пройти уровень!</p>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
